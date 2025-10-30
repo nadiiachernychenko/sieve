@@ -1,0 +1,23 @@
+sleep   10043 [003]  2276.748508:    5030234 cycles:P: 
+	    56b2c55f6b80 [unknown] (/usr/bin/sleep)
+	               2 [unknown] ([unknown])
+
+in:imklog     222 [007]  2276.756174:    3307462 cycles:P: 
+	ffffffff870abe8c switch_mm_irqs_off+0x3c ([kernel.kallsyms])
+	ffffffff88085eeb __schedule+0x31b ([kernel.kallsyms])
+	ffffffff8808674f schedule+0x6f ([kernel.kallsyms])
+	ffffffff871a01da syslog_print+0xea ([kernel.kallsyms])
+	ffffffff871a170d do_syslog.part.0+0xfd ([kernel.kallsyms])
+	ffffffff871a368d do_syslog+0x3d ([kernel.kallsyms])
+	ffffffff875076b7 kmsg_read+0x47 ([kernel.kallsyms])
+	ffffffff874f3845 proc_reg_read+0x35 ([kernel.kallsyms])
+	ffffffff8744b0d1 vfs_read+0xb1 ([kernel.kallsyms])
+	ffffffff8744bc9b ksys_read+0x6b ([kernel.kallsyms])
+	ffffffff8744bd4d __x64_sys_read+0x1d ([kernel.kallsyms])
+	ffffffff87004f2c x64_sys_call+0x170c ([kernel.kallsyms])
+	ffffffff880785aa do_syscall_64+0x5a ([kernel.kallsyms])
+	ffffffff88200134 entry_SYSCALL_64_after_hwframe+0x78 ([kernel.kallsyms])
+	    7d8a0d71baca read+0x4a (/usr/lib/x86_64-linux-gnu/libc.so.6)
+	    7d8a0d81683e [unknown] (/usr/lib/x86_64-linux-gnu/rsyslog/imklog.so)
+	ffffffffffffffff [unknown] ([unknown])
+
